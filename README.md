@@ -1,8 +1,5 @@
 # Hi, I'm Joel
 
-<p align="center">
-  <strong>RISC-V · RTL · FPGA · ASIC Flows · Low-Level Systems</strong>
-</p>
 
 <p align="center">
   <a href="https://github.com/joeldanphilip">
